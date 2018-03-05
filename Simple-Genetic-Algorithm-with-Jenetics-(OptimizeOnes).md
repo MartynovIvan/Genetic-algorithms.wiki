@@ -7,7 +7,6 @@ We created the BitChromosome with a length of 10, and the probability of having 
 Now, let’s create the execution environment:
 
 `Engine<BitGene, Integer> engine`
-
 `= Engine.builder(SimpleGeneticAlgorithm::eval, gtf).build();`
 
 The eval() method returns the bit count:
