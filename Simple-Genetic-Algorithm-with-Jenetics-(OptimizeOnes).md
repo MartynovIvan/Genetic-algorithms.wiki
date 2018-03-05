@@ -8,7 +8,7 @@ Now, let’s create the execution environment:
 
 `Engine<BitGene, Integer> engine`
 
-  `= Engine.builder(SimpleGeneticAlgorithm::eval, gtf).build();`
+`= Engine.builder(SimpleGeneticAlgorithm::eval, gtf).build();`
 
 The eval() method returns the bit count:
 
