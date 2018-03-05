@@ -1,6 +1,7 @@
 Let’s assume that we need to solve the simplest binary problem, where we need to optimize the positions of the 1 bits in the chromosome consisting of 0’s and 1’s. First, we need to define the factory suitable for the problem:
 
 `Factory<Genotype<BitGene>> gtf = Genotype.of(BitChromosome.of(10, 0.5));`
+
 We created the BitChromosome with a length of 10, and the probability of having 1’s in the chromosome equal to 0.5.
 
 Now, let’s create the execution environment:
