@@ -13,7 +13,7 @@ The eval() method returns the bit count:
 
 `private Integer eval(Genotype<BitGene> gt) {`
 
-    `return gt.getChromosome().as(BitChromosome.class).bitCount();`
+`   return gt.getChromosome().as(BitChromosome.class).bitCount();`
 
 `}`
 
