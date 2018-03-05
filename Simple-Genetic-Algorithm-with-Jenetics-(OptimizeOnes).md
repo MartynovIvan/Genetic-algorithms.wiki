@@ -9,9 +9,9 @@ Now, let’s create the execution environment:
   `_= Engine.builder(SimpleGeneticAlgorithm::eval, gtf).build();_`
 `_The eval() method returns the bit count:_`
 
-_`private Integer eval(Genotype<BitGene> gt) {`_
-    _`return gt.getChromosome().as(BitChromosome.class).bitCount();`_
-_`}`_
+`_private Integer eval(Genotype<BitGene> gt) {_`
+    `_return gt.getChromosome().as(BitChromosome.class).bitCount();_`
+`_}`_
 
 In the final step, we start the evolution and collect the results:
 
