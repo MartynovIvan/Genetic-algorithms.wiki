@@ -8,7 +8,8 @@ Now, let’s create the execution environment:
 
 `Engine<BitGene, Integer> engine`
   `= Engine.builder(SimpleGeneticAlgorithm::eval, gtf).build();`
-`The eval() method returns the bit count:`
+
+The eval() method returns the bit count:
 
 `private Integer eval(Genotype<BitGene> gt) {`
     `return gt.getChromosome().as(BitChromosome.class).bitCount();`
@@ -19,6 +20,7 @@ In the final step, we start the evolution and collect the results:
 `Genotype<BitGene> result = engine.stream()`
   `.limit(500)`
   `.collect(EvolutionResult.toBestGenotype());`
+
 The final result will look similar to this:
 
 **Before the evolution:**
