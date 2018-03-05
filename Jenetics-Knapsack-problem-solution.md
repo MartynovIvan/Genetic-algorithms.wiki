@@ -52,6 +52,8 @@ It’s important to have maximum generations limit, otherwise, the simulations m
 
 The final result contains a lot of information:
 
+
+***
 +---------------------------------------------------------------------------+
 |  Time statistics                                                          |
 +---------------------------------------------------------------------------+
@@ -78,6 +80,8 @@ The final result contains a lot of information:
 |                      std  = 131,567063841418                              |
 +---------------------------------------------------------------------------+
 ***
+
+
 
 This particular time, we were able to put items with a total value of 716,68 in the best scenario. We also can see the detailed statistics of evolution and time.
 
