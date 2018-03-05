@@ -13,22 +13,22 @@ The Jenetics library allows us to solve even more sophisticated problems, such a
 
 Let’s start with defining the bag size and number of items:
 
-int nItems = 15;
-double ksSize = nItems * 100.0 / 3.0;
+**int nItems = 15;**
+**double ksSize = nItems * 100.0 / 3.0;**
 In the next step, we’ll generate a random array containing KnapsackItem objects (defined by size and value fields) and we’ll put those items randomly inside the knapsack, using the First Fit method:
 
-KnapsackFF ff = new KnapsackFF(Stream.generate(KnapsackItem::random)
-  .limit(nItems)
-  .toArray(KnapsackItem[]::new), ksSize);
+**KnapsackFF ff = new KnapsackFF(Stream.generate(KnapsackItem::random)**
+  **.limit(nItems)**
+  **.toArray(KnapsackItem[]::new), ksSize);**
 Next, we need to create the Engine:
 
-Engine<BitGene, Double> engine
-  = Engine.builder(ff, BitChromosome.of(nItems, 0.5))
-  .populationSize(500)
-  .survivorsSelector(new TournamentSelector<>(5))
-  .offspringSelector(new RouletteWheelSelector<>())
-  .alterers(new Mutator<>(0.115), new SinglePointCrossover<>(0.16))
-  .build();
+**Engine<BitGene, Double> engine**
+  **= Engine.builder(ff, BitChromosome.of(nItems, 0.5))**
+  **.populationSize(500)**
+  **.survivorsSelector(new TournamentSelector<>(5))**
+  **.offspringSelector(new RouletteWheelSelector<>())**
+  **.alterers(new Mutator<>(0.115), new SinglePointCrossover<>(0.16))**
+  **.build();**
 There are a few points to note here:
 
 population size is 500
@@ -36,14 +36,14 @@ the offspring will be chosen through the tournament and roulette wheel selection
 as we did in the previous subsection, we need also to define the alterers for the newly created offspring
 There is also one very important feature of Jenetics. We can easily collect all statistics and insights from the whole simulation duration. We are going to do this by using the EvolutionStatistics class:
 
-EvolutionStatistics<Double, ?> statistics = EvolutionStatistics.ofNumber();
+**EvolutionStatistics<Double, ?> statistics = EvolutionStatistics.ofNumber();**
 Finally, let’s run the simulations:
 
-Phenotype<BitGene, Double> best = engine.stream()
-  .limit(bySteadyFitness(7))
-  .limit(100)
-  .peek(statistics)
-  .collect(toBestPhenotype());
+**Phenotype<BitGene, Double> best = engine.stream()**
+  **.limit(bySteadyFitness(7))**
+  **.limit(100)**
+  **.peek(statistics)**
+  **.collect(toBestPhenotype());**
 Please note that we are updating the evaluation statistics after each generation, which is limited to 7 steady generation and a maximum of 100 generations in total. In more detail there are two possible scenarios:
 
 we achieve 7 steady generations, then the simulation stops
@@ -77,6 +77,8 @@ The final result contains a lot of information:
 |                      var  = 17309,892287851708                            |
 |                      std  = 131,567063841418                              |
 +---------------------------------------------------------------------------+
+***
+
 This particular time, we were able to put items with a total value of 716,68 in the best scenario. We also can see the detailed statistics of evolution and time.
 
 How to test?
