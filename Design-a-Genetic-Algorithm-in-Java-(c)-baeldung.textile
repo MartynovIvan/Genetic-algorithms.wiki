@@ -18,8 +18,6 @@ Let’s take a look at the basic process for a simple genetic algorithm.
 3.1. Initialization
 In the initialization step, we generate a random Population that serves as a first solution. First, we need to decide how big the Population will be and what is the final solution that we expect:
 
-1
-2
 SimpleGeneticAlgorithm.runAlgorithm(50,
   "1011000100000100010000100000100111001000000100000100000000001111");
 In the above example, the Population size is 50, and the correct solution is represented by the binary bit string that we may change at any time.
