@@ -1,5 +1,5 @@
 1. Introduction
-The aim of this series is to explain the idea of genetic algorithms.
+The aim of this is to explain the idea of genetic algorithms.
 
 Genetic algorithms are designed to solve problems by using the same processes as in nature — they use a combination of selection, recombination, and mutation to evolve a solution to a problem.
 
